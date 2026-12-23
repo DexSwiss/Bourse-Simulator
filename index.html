@@ -1,5 +1,5 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Retour en bourse</title>
+<title>Bourse-Simulator</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="claude:search" content="Jeu de simulation boursière en français avec de vrais cours quotidiens d'actions américaines depuis 2015, plus des entreprises inventées et un fil de nouvelles fictives qui font bouger les cours. On choisit sa date de départ, on achète et vend, on avance le temps à la vitesse voulue et on compare son portefeuille au S&P 500.">
 <style>
@@ -130,7 +130,7 @@ tr[data-o]{cursor:pointer}tr[data-o]:hover{background:var(--sel)}
 #tipbox p{margin:0;line-height:1.45}#tipbox p+p{border-top:1px solid var(--line);padding-top:6px}
 </style>
 <div class="wrap">
-<div class="g" style="justify-content:space-between"><h1 style="font-size:20px">Retour en bourse</h1><span class="g"><button id="help" title="Comment jouer ?" aria-label="Comment jouer ?">?</button><button id="endbtn" type="button" hidden></button><button id="menu" hidden>Accueil</button></span></div>
+<div class="g" style="justify-content:space-between"><h1 style="font-size:20px">Bourse-Simulator</h1><span class="g"><button id="help" title="Comment jouer ?" aria-label="Comment jouer ?">?</button><button id="endbtn" type="button" hidden></button><button id="menu" hidden>Accueil</button></span></div>
 <p id="load" role="status">Chargement des cours…</p>
 <div id="home" class="box" hidden>
 <svg class="hero" viewBox="0 0 520 150" role="img" aria-label="Graphique boursier décoratif"><path d="M19 115V133" stroke="#5be3a4"/><rect x="14" y="123" width="10" height="3" fill="#5be3a4" opacity=".85"/><path d="M40 111V131" stroke="#5be3a4"/><rect x="35" y="119" width="10" height="4" fill="#5be3a4" opacity=".85"/><path d="M61 98V127" stroke="#5be3a4"/><rect x="56" y="106" width="10" height="13" fill="#5be3a4" opacity=".85"/><path d="M82 95V114" stroke="#5be3a4"/><rect x="77" y="103" width="10" height="3" fill="#5be3a4" opacity=".85"/><path d="M103 92V111" stroke="#5be3a4"/><rect x="98" y="100" width="10" height="3" fill="#5be3a4" opacity=".85"/><path d="M124 87V108" stroke="#5be3a4"/><rect x="119" y="95" width="10" height="5" fill="#5be3a4" opacity=".85"/><path d="M145 87V108" stroke="#ff9097"/><rect x="140" y="95" width="10" height="5" fill="#ff9097" opacity=".85"/><path d="M166 88V108" stroke="#5be3a4"/><rect x="161" y="96" width="10" height="3" fill="#5be3a4" opacity=".85"/><path d="M187 82V104" stroke="#5be3a4"/><rect x="182" y="90" width="10" height="6" fill="#5be3a4" opacity=".85"/><path d="M208 72V98" stroke="#5be3a4"/><rect x="203" y="80" width="10" height="10" fill="#5be3a4" opacity=".85"/><path d="M229 72V95" stroke="#ff9097"/><rect x="224" y="80" width="10" height="7" fill="#ff9097" opacity=".85"/><path d="M250 79V97" stroke="#ff9097"/><rect x="245" y="87" width="10" height="3" fill="#ff9097" opacity=".85"/><path d="M271 81V103" stroke="#ff9097"/><rect x="266" y="89" width="10" height="7" fill="#ff9097" opacity=".85"/><path d="M292 77V103" stroke="#5be3a4"/><rect x="287" y="85" width="10" height="10" fill="#5be3a4" opacity=".85"/><path d="M313 69V93" stroke="#5be3a4"/><rect x="308" y="77" width="10" height="8" fill="#5be3a4" opacity=".85"/><path d="M334 69V93" stroke="#ff9097"/><rect x="329" y="77" width="10" height="8" fill="#ff9097" opacity=".85"/><path d="M355 63V93" stroke="#5be3a4"/><rect x="350" y="71" width="10" height="15" fill="#5be3a4" opacity=".85"/><path d="M376 49V79" stroke="#5be3a4"/><rect x="371" y="57" width="10" height="14" fill="#5be3a4" opacity=".85"/><path d="M397 42V65" stroke="#5be3a4"/><rect x="392" y="50" width="10" height="7" fill="#5be3a4" opacity=".85"/><path d="M418 36V58" stroke="#5be3a4"/><rect x="413" y="44" width="10" height="6" fill="#5be3a4" opacity=".85"/><path d="M439 36V57" stroke="#ff9097"/><rect x="434" y="44" width="10" height="5" fill="#ff9097" opacity=".85"/><path d="M460 41V66" stroke="#ff9097"/><rect x="455" y="49" width="10" height="9" fill="#ff9097" opacity=".85"/><path d="M481 46V66" stroke="#5be3a4"/><rect x="476" y="54" width="10" height="4" fill="#5be3a4" opacity=".85"/><path d="M502 12V62" stroke="#5be3a4"/><rect x="497" y="20" width="10" height="34" fill="#5be3a4" opacity=".85"/><polyline class="line" points="19,138 40,135 61,126 82,118 103,116 124,112 145,111 166,112 187,107 208,99 229,98 250,102 271,106 292,104 313,95 334,95 355,92 376,78 397,67 418,61 439,61 460,68 481,70 502,51" fill="none" stroke="#fff" stroke-width="2.5" opacity=".9"/></svg>
@@ -677,7 +677,7 @@ function renderSlots(){
 function slotClick(e){
  const b=e.target.closest('[data-sl]');if(!b)return;const k=b.dataset.sl,a=k[0],i=+k.slice(1);
  if(a=='r'){const g=slotGet(i);if(g)enter(g)}
- else if(a=='x'){const raw=localStorage.getItem(SK(i));if(!raw)return;const u=URL.createObjectURL(new Blob([raw],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download='retour-en-bourse-slot-'+i+'.json';document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)}
+ else if(a=='x'){const raw=localStorage.getItem(SK(i));if(!raw)return;const u=URL.createObjectURL(new Blob([raw],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download='bourse-simulator-slot-'+i+'.json';document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)}
  else if(a=='d'){if(slotArm!=i){slotArm=i;clearTimeout(slotT);b.textContent=T('Confirmer la suppression ?');slotT=setTimeout(()=>{slotArm=0;renderSlots()},3000);return}
   clearTimeout(slotT);slotArm=0;try{localStorage.removeItem(SK(i))}catch(_){}if(G&&G.slot==i)G=null;renderSlots();home();say(T('Partie supprimée.'))}
 }
@@ -993,7 +993,7 @@ function applyStatic(){
   for(const el of document.querySelectorAll('[placeholder],[aria-label],[title]'))for(const a of ['placeholder','aria-label','title'])if(el.hasAttribute(a))STAT.push([el,a,el.getAttribute(a)]);
  }
  for(const r of STAT){if(r.length==4)r[0].nodeValue=r[1]+T(r[2])+r[3];else r[0].setAttribute(r[1],T(r[2]))}
- document.title=T('Retour en bourse');
+ document.title='Bourse-Simulator';
 }
 function setLang(l,c){
  if(LANGS[l])LANG=l;if(CURS[c])CUR=c;
