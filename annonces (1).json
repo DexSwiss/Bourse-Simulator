@@ -1,0 +1,15 @@
+{
+  "annonces": [
+    {
+      "date": "2026-12-22 08:30",
+      "texte": {
+        "fr": "Bienvenue dans Bourse-Simulator ! Les annonces des admins apparaîtront ici.",
+        "en": "Welcome to Bourse-Simulator! Admin announcements will appear here.",
+        "de": "Willkommen bei Bourse-Simulator! Hier erscheinen die Ankündigungen der Admins.",
+        "es": "¡Bienvenido a Bourse-Simulator! Aquí aparecerán los anuncios de los administradores.",
+        "it": "Benvenuto in Bourse-Simulator! Qui compariranno gli annunci degli amministratori.",
+        "ru": "Добро пожаловать в Bourse-Simulator! Здесь будут появляться объявления администраторов."
+      }
+    }
+  ]
+}
